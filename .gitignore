@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+venv/
+node_modules/
+dist/
+.vscode/
+.DS_Store
+backend/credentials.json
+backend/token.json
